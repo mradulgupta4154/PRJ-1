@@ -25,7 +25,7 @@ No installation needed.
 
 1. Download or clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/PRJ-1.git
+   git clone https://github.com/<mradulgupta4154>/PRJ-1.git
    ```
 2. Keep all three files in the same folder.
 3. Open `P-1.html` in any modern browser (Chrome, Edge, Firefox, Safari).
