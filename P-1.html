@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pathfinding Visualizer</title>
+<link rel="stylesheet" href="P-1.CSS">
+</head>
+<body>
+<header>
+  <h1>Pathfinding Visualizer</h1>
+  <p>Watch BFS and DFS search for a path, one step at a time.</p>
+</header>
+
+<main>
+  <div class="controls">
+    <label>Algorithm
+      <select id="algo">
+        <option value="bfs">BFS</option>
+        <option value="dfs">DFS</option>
+      </select>
+    </label>
+    <label>Speed <input type="range" id="speed" min="1" max="100" value="80"></label>
+    <button class="primary" id="runBtn">Start</button>
+    <button id="clearPathBtn">Clear path</button>
+    <button id="resetBtn">Reset board</button>
+    <button id="mazeBtn">Random walls</button>
+  </div>
+  <div class="controls">
+    <span style="font-size:.8rem;color:var(--muted)">Click or drag to draw:</span>
+    <div class="tools">
+      <label><input type="radio" name="tool" value="wall" checked>Wall</label>
+      <label><input type="radio" name="tool" value="erase">Erase</label>
+      <label><input type="radio" name="tool" value="start">Move Start</label>
+      <label><input type="radio" name="tool" value="end">Move End</label>
+    </div>
+  </div>
+  <div class="legend">
+    <span class="lg-start">Start</span><span class="lg-end">End</span><span class="lg-wall">Wall</span>
+    <span class="lg-vis">Visited</span><span class="lg-path">Shortest path</span>
+  </div>
+  <div id="gridWrap"><div id="grid"></div></div>
+  <div class="stats">
+    <div>Visited cells: <b id="stVisited">0</b></div>
+    <div>Path length: <b id="stPath">0</b></div>
+    <div id="stMsg"></div>
+  </div>
+  <div class="info" id="algoInfo"></div>
+</main>
+
+<script src="P-1.JS"></script>
+</body>
+</html>
